@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "22875678899",
+    "project_id": "medcardsystem",
+    "storage_bucket": "medcardsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:22875678899:android:c641abc52bed738ded68c6",
+        "android_client_info": {
+          "package_name": "com.medcard.system"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAybkZTCAc-l5B-6dGoRbM-ZUKmZ9Z6RTg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

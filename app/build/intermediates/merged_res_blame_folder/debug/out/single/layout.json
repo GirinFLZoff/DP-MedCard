@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\item_patient.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\item_patient.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_settings.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\item_medical_record.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\item_medical_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_audit_log.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_audit_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\dialog_add_lab_result.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\dialog_add_lab_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\dialog_add_medical_record.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\dialog_add_medical_record.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\item_lab_result.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\item_lab_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_add_edit_patient.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_add_edit_patient.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_register.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_register.xml"
+    },
+    {
+        "merged": "com.medcard.system.app-mergeDebugResources-59:/layout/activity_settings.xml",
+        "source": "com.medcard.system.app-main-62:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\item_audit_log.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\item_audit_log.xml"
+    },
+    {
+        "merged": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-mergeDebugResources-59:\\layout\\activity_patient_detail.xml",
+        "source": "C:\\Users\\f0LZY\\.gradle\\daemon\\8.2\\com.medcard.system.app-main-62:\\layout\\activity_patient_detail.xml"
+    }
+]
